@@ -1,0 +1,535 @@
+
+/* =================================
+   PETCARE WEBSITE - MAIN CSS
+================================= */
+
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f8fa;
+    color: #263238;
+    line-height: 1.6;
+}
+
+section {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 30px;
+    color: #123b4a;
+    margin-bottom: 20px;
+}
+
+/* HEADER AND NAVIGATION */
+header {
+    background-color: #123b4a;
+    color: white;
+    padding: 20px 7%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav li {
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #63d6c3;
+}
+
+/* HOME SECTION */
+#home {
+    background: linear-gradient(120deg, #e1f7f2, #bce9df);
+    padding: 100px 8%;
+    text-align: center;
+    display: block;
+}
+
+.home-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.home-text {
+    text-align: center;
+}
+
+.home-text h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    color: #123f4c;
+    margin-bottom: 18px;
+}
+
+.home-text p {
+    font-size: 18px;
+    color: #31565b;
+    margin-bottom: 25px;
+}
+
+/* HOME BUTTON */
+.home-text a,
+.btn {
+    display: inline-block;
+    background-color: #147d70;
+    color: white;
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.home-text a:hover,
+.btn:hover {
+    background-color: #105d54;
+}
+
+/* ABOUT SECTION */
+#about {
+    background-color: white;
+}
+
+/* SERVICES SECTION */
+#services {
+    background-color: #f5f8fa;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.service-card {
+    background-color: white;
+    width: 280px;
+    padding: 30px 20px;
+    border-radius: 12px;
+    border: 1px solid #e1efeb;
+    border-bottom: 4px solid #35a995;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card h3 {
+    color: #168b7a;
+    margin-bottom: 12px;
+}
+
+/* PROVIDERS / EXPERTS SECTION */
+#vets {
+    background-color: #eaf5f5;
+}
+
+.provider-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.provider-card {
+    background-color: white;
+    padding: 20px 10px;
+    border-radius: 12px;
+    border: 1px solid #e1efeb;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
+
+.provider-card h3 {
+    font-size: 16px;
+    color: #168b7a;
+    margin-bottom: 8px;
+}
+
+/* APPOINTMENT SECTION */
+#appointment {
+    background-color: white;
+}
+
+#appointment form {
+    max-width: 520px;
+    margin: 25px auto;
+    padding: 30px;
+    background-color: #f5f8fa;
+    border: 1px solid #e1efeb;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+#appointment label {
+    display: block;
+    margin: 15px 0 6px;
+    font-weight: bold;
+    color: #123b4a;
+}
+
+#appointment input,
+#appointment select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5d8;
+    border-radius: 7px;
+    font-size: 15px;
+    background-color: white;
+}
+
+#appointment input:focus,
+#appointment select:focus {
+    outline: none;
+    border-color: #168b7a;
+}
+
+#appointment button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 14px;
+    background-color: #168b7a;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#appointment button:hover {
+    background-color: #10695d;
+}
+
+#bookingMessage {
+    max-width: 520px;
+    margin: 20px auto;
+    padding: 15px;
+    color: #126b4c;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+/* CONTACT AND CUSTOMER SUPPORT */
+#contact {
+    background-color: #eaf5f2;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.contact-card {
+    background-color: white;
+    width: 280px;
+    padding: 28px 20px;
+    border-radius: 12px;
+    border: 1px solid #dcece7;
+    border-bottom: 4px solid #35a995;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+}
+
+.contact-card h3 {
+    color: #147d70;
+    margin-bottom: 12px;
+}
+
+.contact-card p {
+    margin-bottom: 8px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #123b4a;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    #home {
+        padding: 65px 5%;
+    }
+
+    .home-text h1 {
+        font-size: 34px;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+
+    #appointment form {
+        padding: 20px;
+    }
+
+}
+
+/* Home section with pet image */
+
+#home {
+    padding: 80px 8%;
+    background: linear-gradient(120deg, #f0fbff, #dff7ff);
+}
+
+.home-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.home-text {
+    flex: 1;
+}
+
+.home-text h1 {
+    font-size: 48px;
+    color: #102b3a;
+    margin-bottom: 20px;
+}
+
+.home-text p {
+    color: #536773;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.home-image {
+    flex: 1;
+    position: relative;
+}
+
+.home-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 22px;
+    display: block;
+}
+
+.trust-badge {
+    position: absolute;
+    bottom: -20px;
+    left: -20px;
+    background: white;
+    padding: 15px 20px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.trust-icon {
+    background: #69c9e8;
+    color: white;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.trust-badge small {
+    display: block;
+    color: #71808a;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.trust-badge strong {
+    color: #173746;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .home-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .home-text h1 {
+        font-size: 36px;
+    }
+
+    .home-image {
+        width: 100%;
+    }
+
+    .trust-badge {
+        left: 10px;
+    }
+}
+#home .home-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+    gap: 40px;
+}
+
+#home .home-text,
+#home .home-image {
+    flex: 1;
+    min-width: 0;
+}
+
+#home .home-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 22px;
+}
+
+#home .trust-badge {
+    bottom: -15px;
+    left: -15px;
+}
+
+@media (max-width: 768px) {
+    #home .home-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+#home .home-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+    text-align: left;
+}
+
+#home .home-text,
+#home .home-image {
+    flex: 1;
+}
+
+#home .home-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    #home .home-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+/* Mobile layout fixes */
+
+@media (max-width: 768px) {
+
+    html, body {
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    #home .home-content {
+        flex-direction: column;
+        width: 100%;
+        gap: 25px;
+    }
+
+    #home .home-image {
+        width: 100%;
+    }
+
+    #home .home-image img {
+        width: 100%;
+        height: 230px;
+        object-fit: cover;
+    }
+
+    #home .trust-badge {
+        position: static;
+        width: fit-content;
+        margin: 15px auto 0;
+    }
+
+    #about {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 40px 20px;
+    }
+
+    #about p {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        box-sizing: border-box;
+    }
+}

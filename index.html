@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PetCare | Pet Care Appointment Portal</title>
+
+    <!-- Connecting CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <h2 class="logo">PetCare 🐾</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#vets">Our Vets</a></li>
+                <li><a href="#appointment">Book Appointment</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<section id="home">
+    <div class="home-content">
+
+        <div class="home-text">
+            <h1>We Care For Your Pets</h1>
+            <p>Professional care, love and attention for your beloved companions.</p>
+
+            <a href="#appointment" class="btn">Book an Appointment</a>
+        </div>
+
+
+            <div class="trust-badge">
+                <span class="trust-icon">✓</span>
+                <div>
+                    <small>TRUSTED BY</small>
+                    <strong>1000+ Families</strong>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- About Section -->
+    <section id="about">
+
+        <h2>About PetCare</h2>
+
+        <p>
+            PetCare is a pet care appointment portal
+            designed to make veterinary services
+            easily accessible for pet owners.
+        </p>
+
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+
+        <h2>Our Services</h2>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <h3>Health Checkup</h3>
+                <p>Regular health checkups for your pets.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Vaccination</h3>
+                <p>Keep your pets protected and healthy.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Pet Grooming</h3>
+                <p>Professional grooming for your pets.</p>
+            </div>
+
+            <div class="service-card">
+    <h3>Pet Training</h3>
+    <p>Basic obedience and behavior training for your pets.</p>
+</div>
+
+        </div>
+
+    </section>
+
+<section id="vets">
+
+    <h2>Meet Our Experts</h2>
+
+    <p>Our experienced team is here for your pets.</p>
+
+    <div class="provider-container">
+
+        <!-- 5 Veterinarians -->
+        <div class="provider-card">
+            <h3>Dr. Aditi Sharma</h3>
+            <p>Veterinarian</p>
+        </div>
+
+        <div class="provider-card">
+            <h3>Dr. Rahul Verma</h3>
+            <p>Veterinarian</p>
+        </div>
+
+        <div class="provider-card">
+            <h3>Dr. Neha Kapoor</h3>
+            <p>Veterinarian</p>
+        </div>
+
+        <div class="provider-card">
+            <h3>Dr. Arjun Mehta</h3>
+            <p>Veterinarian</p>
+        </div>
+
+        <div class="provider-card">
+            <h3>Dr. Priya Singh</h3>
+            <p>Veterinarian</p>
+        </div>
+
+        <!-- 3 Pet Groomers -->
+        <div class="provider-card">
+            <h3>Riya Malhotra</h3>
+            <p>Pet Groomer</p>
+        </div>
+
+        <div class="provider-card">
+            <h3>Karan Joshi</h3>
+            <p>Pet Groomer</p>
+        </div>
+
+        <div class="provider-card">
+            <h3>Meera Das</h3>
+            <p>Pet Groomer</p>
+        </div>
+
+        <!-- 2 Pet Trainers -->
+        <div class="provider-card">
+            <h3>Aarav Malhotra</h3>
+            <p>Pet Trainer</p>
+        </div>
+
+        <div class="provider-card">
+            <h3>Sana Khan</h3>
+            <p>Pet Trainer</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- Appointment Section -->
+    <section id="appointment">
+
+    
+<h2>Book an Appointment</h2>
+
+<form id="appointmentForm">
+
+    <label>Pet Owner Name:</label>
+    <input type="text" id="ownerName" placeholder="Enter your name" required>
+
+    <label>Pet Name:</label>
+    <input type="text" id="petName" placeholder="Enter pet name" required>
+
+    <label>Pet Type:</label>
+    <select id="petType" required>
+        <option value="">Select Pet Type</option>
+        <option value="Dog">Dog</option>
+        <option value="Cat">Cat</option>
+        <option value="Other">Other</option>
+    </select>
+
+    <label>Service:</label>
+    <select id="service" required>
+        <option value="">Select Service</option>
+        <option value="Health Checkup">Health Checkup</option>
+        <option value="Vaccination">Vaccination</option>
+        <option value="Pet Grooming">Pet Grooming</option>
+        <option value="Pet Training">Pet Training</option>
+    </select>
+
+    <label>Select Date:</label>
+    <input type="date" id="appointmentDate" required>
+
+    <button type="submit">Book Appointment</button>
+
+</form>
+
+<div id="bookingMessage"></div>
+
+
+    </section>
+
+<!-- Contact and Customer Support Section -->
+<section id="contact">
+
+    <h2>Contact & Customer Support</h2>
+
+    <p>Need help? We are here for you and your pets.</p>
+
+    <div class="contact-container">
+
+        <div class="contact-card">
+            <h3>📞 Call Us</h3>
+            <p>+91 XXXXX XXXXX</p>
+            <p>Customer Support</p>
+        </div>
+
+        <div class="contact-card">
+            <h3>✉️ Email Us</h3>
+            <p>support@petcare.example</p>
+            <p>Send us your queries anytime.</p>
+        </div>
+
+        <div class="contact-card">
+            <h3>🕒 Working Hours</h3>
+            <p>Monday - Saturday</p>
+            <p>9:00 AM - 6:00 PM</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 PetCare. All Rights Reserved.</p>
+</footer>
+
+<!-- Connecting JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
+
+
