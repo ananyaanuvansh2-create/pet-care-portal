@@ -8,7 +8,8 @@ let form = document.getElementById("appointmentForm");
 let message = document.getElementById("bookingMessage");
 
 // Handle form submission
-form.addEventListener("submit", function(event) {
+   if (form && message) {
+    form.addEventListener("submit", function(event) {
 
     // Prevent page refresh
     event.preventDefault();
@@ -49,6 +50,7 @@ form.addEventListener("submit", function(event) {
         "<p>Appointment Date: " + date + "</p>";
 
     // Clear the form
-    form.reset();
+        form.reset();
 
-});
+    });
+}
