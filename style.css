@@ -646,4 +646,24 @@ footer p {
         grid-template-columns: 1fr;
     }
 }
+.announcement-banner {
+    background: #fff0d9;
+    color: #713b20;
+    text-align: center;
+    padding: 30px 15px;
+    border-bottom: 4px solid #e8a65b;
+}
 
+.announcement-banner h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.announcement-banner h3 {
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.announcement-banner p {
+    font-size: 16px;
+}
